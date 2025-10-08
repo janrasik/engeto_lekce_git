@@ -1,2 +1,8 @@
 # engeto_lekce_git
 Testovaci repozitar
+prikazy:
+git -- version
+git clone "adresa na repositar z githubu"
+git config --global user.name "Jan Rasik"
+git config --global user.email"hanys.rasik@post.cz"
+git status
