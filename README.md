@@ -11,3 +11,4 @@ git diff
 
 
 test git pull
+test commit bez zpravy
