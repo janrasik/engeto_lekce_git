@@ -8,3 +8,6 @@ git config --global user.email"hanys.rasik@post.cz"
 git status
 git add .
 git diff
+
+
+test git pull
