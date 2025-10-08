@@ -12,3 +12,5 @@ git diff
 
 test git pull
 test commit bez zpravy
+test pull request
+test pull request 2
